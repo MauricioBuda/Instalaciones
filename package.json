@@ -1,0 +1,22 @@
+{
+  "name": "instalaciones",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "funciones:instalar": "npm --prefix functions install",
+    "funciones:desplegar": "firebase deploy --only functions --project instalaciones-fef33"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "firebase": "^13.5.1"
+  },
+  "engines": {
+    "node": ">=24.12.0"
+  }
+}
